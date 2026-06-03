@@ -1,7 +1,3 @@
-# ByeByeAV.exe - Advanced Antivirus Evasion Tool
-
-A n Advanced antivirus evasion tool that uses process hollowing on dllhost.exe and XOR encryption to bypass detection. Bypassed Latest versions of Kaspersky, Sophos and Windows Defender.
-
 ## How It Works
 
 1. **Process Hollowing**: Creates a suspended `dllhost.exe` process
